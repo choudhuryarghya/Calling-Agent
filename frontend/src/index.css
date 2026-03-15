@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #0F172A;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+}
+
+.frostrek-card {
+  @apply bg-slate-800/50 border border-slate-700 rounded-xl p-6 backdrop-blur-sm;
+}
+
+.frostrek-btn-primary {
+  @apply bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition-all active:scale-95;
+}
+
+.frostrek-sidebar-item {
+  @apply flex items-center space-x-3 p-3 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-all;
+}
+
+.frostrek-sidebar-item.active {
+  @apply text-blue-400 bg-blue-600/10;
+}
